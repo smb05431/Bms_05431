@@ -1,0 +1,6 @@
+{
+  "name": "StreamApp — Prototipe Live Streaming Android",
+  "description": "Prototipe interaktif aplikasi live streaming Android dengan mode Clean UI & Wireframe, feed siaran langsung, ruang tonton + live chat, dan simulasi host siaran.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
